@@ -1,5 +1,5 @@
 # DISPORRE LA FOTO
-## per prima cosa disporre la foto delle forbici su un piano, per farlo creare un materiale e cambiare la diffuse, utilizzando come bitmap il jpeg dell' immagine
+### per prima cosa disporre la foto delle forbici su un piano, per farlo creare un materiale e cambiare la diffuse, utilizzando come bitmap il jpeg dell' immagine
 _____
 # INIZIO MODELLAZIONE
 ## creare un piano che contenga tutta l'immagine del manico, aggiungere dei segmenti (4 o 5 per larghezza e lunghezza) trasformare il piano in un'editable poly (click destro_convert to_editable poly) e aggiungere un edit poly
