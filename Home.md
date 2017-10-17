@@ -2,10 +2,10 @@
 ### per prima cosa disporre la foto delle forbici su un piano, per farlo creare un materiale e cambiare la diffuse, utilizzando come bitmap il jpeg dell' immagine
 _____
 # INIZIO MODELLAZIONE
-##![modellazione manico partendo dal piano](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex1/master/img/tutorial/1piano.PNG)
 ### creare un piano che contenga tutta l'immagine del manico, aggiungere dei segmenti (4 o 5 per larghezza e lunghezza) trasformare il piano in un'editable poly (click destro_convert to_editable poly) e aggiungere un edit poly
 (modify_ modify list_ edit poly) A questo punto agendo sulla modifica degli edges e utilizzando il comando cut (edit poly_edit edges_cut), iniziare ad adattare il piano alla forma del manico andando anche a creare il buco per il pollice e l'indice 
 selezionando le facce che non servono e cliccando su "remove"
+![modellazione manico partendo dal piano](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex1/master/img/tutorial/1piano.PNG)
 _____
 # SIMMETRIA
 ### Una volta che il piano corrisponde grossomodo alla forma del manico bisogna agire sullo spessore
