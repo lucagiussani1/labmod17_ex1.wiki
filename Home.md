@@ -23,7 +23,7 @@ ora peò si presenta il problema opposto al precedente, la figura ha una forma t
 ![turbosmooth](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex1/master/img/tutorial/4%20turbosmooth.PNG)
 _____
 # SWIFT LOOP 
-### il problema si risolve introducendo il comando swift loop (edit poly_edit_swift loop) che andrà a creare degli edges di supporto che seguiranno la geometria del manico. Laddove gli edges creati dallo swift loop si interrmpono è possibile
+### il problema si risolve introducendo il comando swift loop (edit poly_edit_swift loop) che andrà a creare degli edges di supporto che seguiranno la geometria del manico. Laddove gli edges creati dallo swift loop si interrompono è possibile
 crearne di nuovi ad esempio con il comando cut o connect (edit poly_edit edges_connect). Dopo aver creato i vari loop di suporto il manico avrà angoli arrotondati come nell'oggetto originale 
 ![swift loop](https://github.com/lucagiussani1/labmod17_ex1/blob/master/img/tutorial/5%20swift%20loop.PNG)
 _____
