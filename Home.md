@@ -23,7 +23,7 @@ ora peò si presenta il problema opposto al precedente, la figura ha una forma t
 ![turbosmooth](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex1/master/img/tutorial/4%20turbosmooth.PNG)
 _____
 # SWIFT LOOP 
-### il problema si risolve introducendo il comando swift loop (edit poly_edit_swift loop) che andrà a creare degli edges di supporto che seguiranno la geometria del manico. laddove gli edges creati dallo swift loop si interrmpono è possibile
+### il problema si risolve introducendo il comando swift loop (edit poly_edit_swift loop) che andrà a creare degli edges di supporto che seguiranno la geometria del manico. Laddove gli edges creati dallo swift loop si interrmpono è possibile
 crearne di nuovi ad esempio con il comando cut o connect (edit poly_edit edges_connect). Dopo aver creato i vari loop di suporto il manico avrà angoli arrotondati come nell'oggetto originale 
 ![swift loop](https://github.com/lucagiussani1/labmod17_ex1/blob/master/img/tutorial/5%20swift%20loop.PNG)
 _____
@@ -34,8 +34,8 @@ _____
 _____
 # MODELLAZIONE LAMA 
 La lama si modella nello stesso modo del manico, partendo da un piano, creando una simmetria e andondole ad unire con gli snap attivi. 
-la lama presdenta una lieve smussatura che le permette appunto di essere affilata e poter tagliare, per crearla ho usato un secondo edit poly ho selezionato gli edges in corrispondenza a dove doveva essere creato lo smusso e li ho 
-arretrati leggermente verso il centro dell'oggettocon il comando muovi dando un'inclinazione simile a quella del modello
+la lama presenta una lieve smussatura che le permette appunto di essere affilata e poter tagliare, per crearla, usare un secondo edit poly, selezionare gli edges in corrispondenza a dove doveva essere creato lo smusso e
+arretrare leggermente verso il centro dell'oggetto con il comando muovi, dando un'inclinazione simile a quella del modello
 ![smusso lama](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex1/master/img/tutorial/8%20smusso%20lama.PNG)
 _____
 # COMPLETAMENTO MODELLO 
