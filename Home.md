@@ -3,18 +3,17 @@
 _____
 # INIZIO MODELLAZIONE
 ### creare un piano che contenga tutta l'immagine del manico, aggiungere dei segmenti (4 o 5 per larghezza e lunghezza) trasformare il piano in un'editable poly (click destro_convert to_editable poly) e aggiungere un edit poly
-(modify_ modify list_ edit poly) A questo punto agendo sulla modifica degli edges e utilizzando il comando cut (edit poly_edit edges_cut), iniziare ad adattare il piano alla forma del manico andando anche a creare il buco per il pollice e l'indice 
-selezionando le facce che non servono e cliccando su "remove"
+(modify_ modify list_ edit poly) A questo punto agendo sulla modifica degli edges e utilizzando il comando cut (edit poly_edit edges_cut), iniziare ad adattare il piano alla forma del manico andando anche a creare il buco per il pollice e l'indice selezionando le facce che non servono e cliccando su "remove"
 ![modellazione manico partendo dal piano](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex1/master/img/tutorial/1piano.PNG)
 _____
 # SIMMETRIA
 ### Una volta che il piano corrisponde grossomodo alla forma del manico bisogna agire sullo spessore
-creare una simmetria lungo l'asse Y (modify_modify list_symmetry) in modo da avere due piani paralleli, uno di poco sotto al'altro dove la distanza tra questi equivale allo spessore delle forbici. il piano di simmetria si puo spostare 
+creare una simmetria lungo l'asse Y (modify_modify list_symmetry) in modo da avere due piani paralleli, uno di poco sotto all'altro dove la distanza tra questi equivale allo spessore delle forbici. Ll piano di simmetria si puo spostare 
 e ruotare agendo su mirror (modify_modify list_symmetry_mirror)
 ![simmetria senza unione](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex1/master/img/tutorial/2simmetria%20senza%20unione.PNG)
 _____
 # UNIONE SIMMETRIE 
-### I due piani paralleli vanno ora uniti. per farlo selezionare i bordi esterni di un piano ad esempio quello superiore, selezionare il comando sposta e tenendo premuto maiusc andare a creare un'altra sequenza di facce e spostarla verso la 
+### I due piani paralleli vanno ora uniti. Per farlo selezionare i bordi esterni di un piano ad esempio quello superiore, selezionare il comando sposta e tenendo premuto maiusc andare a creare un'altra sequenza di facce e spostarla verso la 
 simmetria sottostante. Per avere un risultato preciso avvalersi degli snap dei vertici, facendo combaciare un vertice anche gli altri saranno automaticamente allineati.
 ![unione simmetrie](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex1/master/img/tutorial/3simmetria.PNG)
 _____
@@ -24,7 +23,7 @@ ora peò si presenta il problema opposto al precedente, la figura ha una forma t
 ![turbosmooth](https://raw.githubusercontent.com/lucagiussani1/labmod17_ex1/master/img/tutorial/4%20turbosmooth.PNG)
 _____
 # SWIFT LOOP 
-### il problena si risolve introducendo il comando swift loop (edit poly_edit_swift loop) che andrà a creare degli edges di supporto che seguiranno la geometria del manico. laddove gli edges creati dallo swift loop si interrmpono è possibile
+### il problema si risolve introducendo il comando swift loop (edit poly_edit_swift loop) che andrà a creare degli edges di supporto che seguiranno la geometria del manico. laddove gli edges creati dallo swift loop si interrmpono è possibile
 crearne di nuovi ad esempio con il comando cut o connect (edit poly_edit edges_connect). Dopo aver creato i vari loop di suporto il manico avrà angoli arrotondati come nell'oggetto originale 
 ![swift loop](https://github.com/lucagiussani1/labmod17_ex1/blob/master/img/tutorial/5%20swift%20loop.PNG)
 _____
